@@ -1,0 +1,8 @@
+window.LIBRARY=[
+{category:"Referência didática",title:"Brasil Escola — Química para o ENEM",author:"Brasil Escola",type:"Conteúdo de estudo",note:"Panorama de conteúdos de Química recorrentes no exame; utilize como uma das referências, sem limitar o percurso a ele.",url:"https://vestibular.brasilescola.uol.com.br/enem/conteudo-programatico-quimica-para-enem.htm"},
+{category:"Consulta",title:"Tabela Periódica — IUPAC",author:"União Internacional de Química Pura e Aplicada",type:"Referência científica",note:"Fonte institucional para nomenclatura, símbolos e informações sobre elementos químicos.",url:"https://iupac.org/what-we-do/periodic-table-of-elements/"},
+{category:"Consulta",title:"PubChem",author:"National Library of Medicine",type:"Base de dados",note:"Consulte informações sobre substâncias, estruturas, propriedades e segurança química.",url:"https://pubchem.ncbi.nlm.nih.gov/"},
+{category:"Educação",title:"Khan Academy — Química",author:"Khan Academy",type:"Aulas e exercícios",note:"Apoio para revisar conceitos e praticar conteúdos de Química.",url:"https://pt.khanacademy.org/science/chemistry"},
+{category:"Educação",title:"Sociedade Brasileira de Química",author:"SBQ",type:"Instituição científica",note:"Notícias, divulgação científica e materiais sobre a pesquisa em Química no Brasil.",url:"https://www.sbq.org.br/"},
+{category:"Segurança",title:"FISPQ e segurança química",author:"Referências institucionais e fabricantes",type:"Consulta técnica",note:"Ao estudar produtos químicos, consulte fichas de segurança e siga sempre as orientações de professores e laboratórios.",url:"https://www.gov.br/fundacentro/pt-br"}
+];

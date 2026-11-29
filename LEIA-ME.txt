@@ -1,0 +1,17 @@
+QUÍMICA EM CONSTRUÇÃO — VERSÃO NO PADRÃO DE HISTÓRIA E GEOGRAFIA
+
+Esta versão replica a estrutura visual e de navegação do aplicativo História em Construção:
+- menu lateral fixo e menu recolhível no celular;
+- painel inicial com destaque e indicadores;
+- cronograma com filtros por área, módulos expansíveis e acesso às aulas-guia;
+- linha do tempo, caderno, revisão e biblioteca;
+- progresso e anotações salvos no navegador.
+
+O currículo contém 24 módulos e 144 assuntos. As aulas-guia são roteiros de estudo para orientar o aprofundamento em livros, aulas e exercícios; não substituem conteúdo didático completo.
+
+INSTALAÇÃO
+1. Extraia este ZIP.
+2. No repositório https://github.com/dridritablet-ui/quimica-em-construcao, envie os sete arquivos .html/.css/.js para a raiz.
+3. Faça Commit changes.
+4. Em Settings > Pages, selecione Deploy from a branch, branch main, pasta /(root).
+5. Aguarde a publicação em https://dridritablet-ui.github.io/quimica-em-construcao/
